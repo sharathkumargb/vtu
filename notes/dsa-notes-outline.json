@@ -1,0 +1,10 @@
+{
+  "label": "Supplementary outline; follow official syllabus",
+  "modules": [
+    "Pointers, arrays and sparse matrices",
+    "Stacks and queues",
+    "Circular queues and linked lists",
+    "Trees and binary search trees",
+    "Graphs, hashing and priority queues"
+  ]
+}

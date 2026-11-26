@@ -1,0 +1,10 @@
+{
+  "label": "Supplementary outline, not official notes",
+  "modules": [
+    "Java fundamentals and control statements",
+    "Classes, objects, methods and constructors",
+    "Inheritance, packages and interfaces",
+    "Exceptions and multithreading",
+    "Enumerations, wrappers, autoboxing and generics"
+  ]
+}

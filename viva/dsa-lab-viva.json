@@ -1,0 +1,588 @@
+{
+  "source": "Uploaded DSA Lab viva PDF",
+  "parsedCount": 97,
+  "questions": [
+    {
+      "number": 1,
+      "module": 1,
+      "question": "What is a data structure?",
+      "answer": "A data structure is a way of organizing and storing data so that it can be accessed and modified efficiently."
+    },
+    {
+      "number": 2,
+      "module": 1,
+      "question": "What are the types of data structures?",
+      "answer": "Primitive data structures include int, char, float and double. Non-primitive data structures include arrays, linked lists, stacks, queues, trees and graphs."
+    },
+    {
+      "number": 3,
+      "module": 1,
+      "question": "What is the difference between linear and non-linear data structures?",
+      "answer": "In a linear data structure, elements are arranged sequentially, such as arrays and stacks. In a non-linear data structure, elements are arranged hierarchically or as networks, such as trees and graphs."
+    },
+    {
+      "number": 4,
+      "module": 1,
+      "question": "What is an array?",
+      "answer": "An array is a collection of elements of the same data type stored in contiguous memory locations."
+    },
+    {
+      "number": 5,
+      "module": 1,
+      "question": "What is a pointer?",
+      "answer": "A pointer is a variable that stores the memory address of another variable."
+    },
+    {
+      "number": 6,
+      "module": 1,
+      "question": "How do you declare a pointer in C?",
+      "answer": "Example: int *p; declares p as a pointer to an integer."
+    },
+    {
+      "number": 7,
+      "module": 1,
+      "question": "What is a NULL pointer?",
+      "answer": "A NULL pointer does not point to a valid object or memory location."
+    },
+    {
+      "number": 8,
+      "module": 1,
+      "question": "What is dynamic memory allocation?",
+      "answer": "Allocating memory during program execution is called dynamic memory allocation."
+    },
+    {
+      "number": 9,
+      "module": 1,
+      "question": "Which functions are used for dynamic memory allocation in C?",
+      "answer": "The functions are malloc(), calloc(), realloc() and free()."
+    },
+    {
+      "number": 10,
+      "module": 1,
+      "question": "What is the difference between malloc() and calloc()?",
+      "answer": "malloc() allocates a block of memory without initializing its contents. calloc() allocates memory for multiple elements and initializes the allocated bytes to zero."
+    },
+    {
+      "number": 11,
+      "module": 1,
+      "question": "What is the purpose of free()?",
+      "answer": "The free() function releases memory that was allocated dynamically."
+    },
+    {
+      "number": 12,
+      "module": 1,
+      "question": "What is a structure in C?",
+      "answer": "A structure is a user-defined data type that groups variables, possibly of different data types, under one name."
+    },
+    {
+      "number": 13,
+      "module": 1,
+      "question": "What is a union?",
+      "answer": "A union is a user-defined data type in which all members share the same memory location."
+    },
+    {
+      "number": 14,
+      "module": 1,
+      "question": "What is the difference between structure and union?",
+      "answer": "In a structure, each member has separate storage. In a union, all members share the same storage area."
+    },
+    {
+      "number": 15,
+      "module": 1,
+      "question": "What is a polynomial?",
+      "answer": "A polynomial is an expression containing variables, coefficients and non-negative integer exponents, for example 5x^3 + 3x^2 + 2."
+    },
+    {
+      "number": 16,
+      "module": 1,
+      "question": "What is a sparse matrix?",
+      "answer": "A sparse matrix is a matrix in which most of the elements are zero."
+    },
+    {
+      "number": 17,
+      "module": 1,
+      "question": "Why do we use sparse matrix representation?",
+      "answer": "It saves memory by storing only non-zero elements and their positions."
+    },
+    {
+      "number": 18,
+      "module": 1,
+      "question": "What is triplet representation?",
+      "answer": "It represents a sparse matrix by storing three values for each non-zero element: row, column and value."
+    },
+    {
+      "number": 19,
+      "module": 1,
+      "question": "What are the three values stored in the first row of triplet representation?",
+      "answer": "The first row commonly stores the total number of rows, total number of columns and total number of non-zero elements."
+    },
+    {
+      "number": 20,
+      "module": 1,
+      "question": "What is the transpose of a sparse matrix?",
+      "answer": "The transpose is obtained by interchanging the row and column positions of every matrix element."
+    },
+    {
+      "number": 21,
+      "module": 2,
+      "question": "What is a stack?",
+      "answer": "A stack is a linear data structure in which insertion and deletion take place at one end called TOP."
+    },
+    {
+      "number": 22,
+      "module": 2,
+      "question": "Which principle does a stack follow?",
+      "answer": "A stack follows LIFO: Last In, First Out."
+    },
+    {
+      "number": 23,
+      "module": 2,
+      "question": "What are the basic stack operations?",
+      "answer": "PUSH inserts an element, POP removes the top element, and PEEK or TOP reads the top element without removing it."
+    },
+    {
+      "number": 24,
+      "module": 2,
+      "question": "What is PUSH operation?",
+      "answer": "PUSH inserts a new element at the top of the stack."
+    },
+    {
+      "number": 25,
+      "module": 2,
+      "question": "What is POP operation?",
+      "answer": "POP removes the topmost element from the stack."
+    },
+    {
+      "number": 26,
+      "module": 2,
+      "question": "What is stack overflow?",
+      "answer": "Stack overflow occurs when an insertion is attempted on a full stack."
+    },
+    {
+      "number": 27,
+      "module": 2,
+      "question": "What is stack underflow?",
+      "answer": "Stack underflow occurs when a deletion is attempted on an empty stack."
+    },
+    {
+      "number": 28,
+      "module": 2,
+      "question": "What is the initial value of TOP in an array-based stack?",
+      "answer": "In a common array implementation, TOP is initialized to -1 to indicate that the stack is empty."
+    },
+    {
+      "number": 29,
+      "module": 2,
+      "question": "What is the condition for stack overflow in an array of size MAX?",
+      "answer": "The stack is full when top == MAX - 1."
+    },
+    {
+      "number": 30,
+      "module": 2,
+      "question": "What is the condition for stack underflow?",
+      "answer": "The stack is empty when top == -1."
+    },
+    {
+      "number": 31,
+      "module": 2,
+      "question": "What are the applications of stacks?",
+      "answer": "Applications include function calls, recursion, expression conversion, expression evaluation, undo operations and backtracking."
+    },
+    {
+      "number": 32,
+      "module": 2,
+      "question": "What is an infix expression?",
+      "answer": "An infix expression places the operator between operands, for example A+B."
+    },
+    {
+      "number": 33,
+      "module": 2,
+      "question": "What is a prefix expression?",
+      "answer": "A prefix expression places the operator before the operands, for example +AB."
+    },
+    {
+      "number": 34,
+      "module": 2,
+      "question": "What is a postfix expression?",
+      "answer": "A postfix expression places the operator after the operands, for example AB+."
+    },
+    {
+      "number": 35,
+      "module": 2,
+      "question": "Why do we convert infix to postfix? 36. Answer: Postfix expressions can be evaluated using a stack without applying parentheses and precedence rules during the evaluation step. What is operator precedence?",
+      "answer": "Operator precedence determines which operator is performed first in an expression."
+    },
+    {
+      "number": 37,
+      "module": 2,
+      "question": "What is a queue?",
+      "answer": "A queue is a linear data structure in which insertion takes place at REAR and deletion takes place at FRONT."
+    },
+    {
+      "number": 38,
+      "module": 2,
+      "question": "Which principle does a queue follow?",
+      "answer": "A queue follows FIFO: First In, First Out."
+    },
+    {
+      "number": 39,
+      "module": 2,
+      "question": "What are ENQUEUE and DEQUEUE?",
+      "answer": "ENQUEUE inserts an element into a queue. DEQUEUE removes an element from a queue."
+    },
+    {
+      "number": 40,
+      "module": 2,
+      "question": "What is the difference between a stack and a queue?",
+      "answer": "A stack follows LIFO, whereas a queue follows FIFO."
+    },
+    {
+      "number": 41,
+      "module": 3,
+      "question": "What is a circular queue?",
+      "answer": "A circular queue is a queue in which the last array position is logically connected back to the first position."
+    },
+    {
+      "number": 42,
+      "module": 3,
+      "question": "Why do we use a circular queue?",
+      "answer": "It reuses vacant positions at the beginning of the array and avoids the space wastage that can occur in a simple linear queue."
+    },
+    {
+      "number": 43,
+      "module": 3,
+      "question": "What is the difference between a linear queue and a circular queue?",
+      "answer": "In a linear queue, positions are used in a straight sequence. In a circular queue, the rear can wrap around to the beginning."
+    },
+    {
+      "number": 44,
+      "module": 3,
+      "question": "What is the role of the modulo operator (%) in a circular queue?",
+      "answer": "It wraps an index around to the beginning of the array. For example: rear = (rear + 1) % MAX."
+    },
+    {
+      "number": 45,
+      "module": 3,
+      "question": "What is the condition for a circular queue to be full?",
+      "answer": "In the common one-empty-slot implementation, the queue is full when (rear + 1) % MAX == front."
+    },
+    {
+      "number": 46,
+      "module": 3,
+      "question": "What is the condition for a circular queue to be empty?",
+      "answer": "In a common implementation, front == -1 indicates an empty queue."
+    },
+    {
+      "number": 47,
+      "module": 3,
+      "question": "What is a linked list?",
+      "answer": "A linked list is a linear data structure consisting of nodes connected through pointers."
+    },
+    {
+      "number": 48,
+      "module": 3,
+      "question": "What are the fields in a singly linked list node?",
+      "answer": "A typical node contains a data field and a link field that stores the address of the next node."
+    },
+    {
+      "number": 49,
+      "module": 3,
+      "question": "What is a node?",
+      "answer": "A node is an individual element of a linked list containing data and one or more links."
+    },
+    {
+      "number": 50,
+      "module": 3,
+      "question": "What is a header node?",
+      "answer": "A header node is a special node at the beginning of a linked list. It may store list information or serve as a starting node."
+    },
+    {
+      "number": 51,
+      "module": 3,
+      "question": "What is the role of the HEAD pointer?",
+      "answer": "The HEAD pointer stores the address of the first node in a linked list."
+    },
+    {
+      "number": 52,
+      "module": 3,
+      "question": "What is a self-referential structure?",
+      "answer": "It is a structure that contains a pointer to another structure of the same type."
+    },
+    {
+      "number": 53,
+      "module": 3,
+      "question": "What is the advantage of a linked list over an array?",
+      "answer": "A linked list can grow or shrink dynamically, and insertion or deletion does not require shifting all subsequent elements."
+    },
+    {
+      "number": 54,
+      "module": 3,
+      "question": "What is a disadvantage of a linked list?",
+      "answer": "It requires extra memory for pointers and does not support direct random access by index."
+    },
+    {
+      "number": 55,
+      "module": 3,
+      "question": "How do you insert a node at the beginning of a linked list?",
+      "answer": "Create a new node, set newnode->next = head, and then update head = newnode."
+    },
+    {
+      "number": 56,
+      "module": 3,
+      "question": "How do you insert a node at the end of a linked list?",
+      "answer": "Traverse to the last node and set its next pointer to the new node. If the list is empty, make head point to the new node."
+    },
+    {
+      "number": 57,
+      "module": 3,
+      "question": "How do you delete the first node in a linked list?",
+      "answer": "Store the current head in a temporary pointer, move head to head->next, and free the old first node."
+    },
+    {
+      "number": 58,
+      "module": 3,
+      "question": "What is a doubly linked list?",
+      "answer": "A doubly linked list is a list in which each node contains links to both the previous and the next nodes."
+    },
+    {
+      "number": 59,
+      "module": 3,
+      "question": "What is the advantage of a doubly linked list?",
+      "answer": "It supports traversal in both forward and backward directions."
+    },
+    {
+      "number": 60,
+      "module": 3,
+      "question": "What are linked stacks and linked queues?",
+      "answer": "A linked stack implements stack operations using linked-list nodes. A linked queue implements queue operations using linked-list nodes."
+    },
+    {
+      "number": 61,
+      "module": 4,
+      "question": "What is a tree?",
+      "answer": "A tree is a non-linear hierarchical data structure consisting of nodes connected by edges."
+    },
+    {
+      "number": 62,
+      "module": 4,
+      "question": "What is the root node?",
+      "answer": "The root is the topmost node of a tree and has no parent."
+    },
+    {
+      "number": 63,
+      "module": 4,
+      "question": "What is a leaf node?",
+      "answer": "A leaf node is a node that has no children."
+    },
+    {
+      "number": 64,
+      "module": 4,
+      "question": "What is a parent node?",
+      "answer": "A parent is a node that has one or more child nodes."
+    },
+    {
+      "number": 65,
+      "module": 4,
+      "question": "What is a child node?",
+      "answer": "A child is a node directly connected below another node."
+    },
+    {
+      "number": 66,
+      "module": 4,
+      "question": "What is the degree of a node?",
+      "answer": "The degree of a node is the number of its children."
+    },
+    {
+      "number": 67,
+      "module": 4,
+      "question": "What is the height of a tree?",
+      "answer": "Height is the number of edges on the longest downward path from the root to a leaf. Some conventions count levels or nodes instead, so the convention should be stated."
+    },
+    {
+      "number": 68,
+      "module": 4,
+      "question": "What is a binary tree?",
+      "answer": "A binary tree is a tree in which each node can have at most two children."
+    },
+    {
+      "number": 69,
+      "module": 4,
+      "question": "What are the two children of a binary tree node called?",
+      "answer": "They are called the left child and the right child."
+    },
+    {
+      "number": 70,
+      "module": 4,
+      "question": "What is a complete binary tree?",
+      "answer": "A complete binary tree has every level full except possibly the last, and the last level is filled from left to right."
+    },
+    {
+      "number": 71,
+      "module": 4,
+      "question": "What is a full binary tree?",
+      "answer": "A full binary tree is one in which every node has either zero or exactly two children."
+    },
+    {
+      "number": 72,
+      "module": 4,
+      "question": "How is a binary tree represented using an array?",
+      "answer": "Nodes are stored in array positions according to their parent-child relationships."
+    },
+    {
+      "number": 73,
+      "module": 4,
+      "question": "What are the child indices in a 1-based array representation?",
+      "answer": "For a node at index i, the left child is at 2i and the right child is at 2i + 1. The parent is at floor(i/2). If a node is at index 3, what are its left and right child indices? Answer: The left child is at index 6 and the right child is at index 7."
+    },
+    {
+      "number": 74,
+      "module": 4,
+      "question": "What are the two common representations of a binary tree?",
+      "answer": "Array representation and linked representation."
+    },
+    {
+      "number": 75,
+      "module": 4,
+      "question": "What is tree traversal?",
+      "answer": "Tree traversal is the process of visiting every node of a tree in a specified order."
+    },
+    {
+      "number": 76,
+      "module": 4,
+      "question": "What are the three main depth-first tree traversals?",
+      "answer": "Preorder, inorder and postorder."
+    },
+    {
+      "number": 77,
+      "module": 4,
+      "question": "What is preorder traversal?",
+      "answer": "Preorder visits Root, then Left subtree, then Right subtree (NLR)."
+    },
+    {
+      "number": 78,
+      "module": 4,
+      "question": "What is inorder traversal?",
+      "answer": "Inorder visits Left subtree, then Root, then Right subtree (LNR)."
+    },
+    {
+      "number": 79,
+      "module": 4,
+      "question": "What is postorder traversal?",
+      "answer": "Postorder visits Left subtree, then Right subtree, then Root (LRN)."
+    },
+    {
+      "number": 80,
+      "module": 5,
+      "question": "What is a graph?",
+      "answer": "A graph is a non-linear data structure consisting of vertices (nodes) and edges connecting them."
+    },
+    {
+      "number": 81,
+      "module": 5,
+      "question": "What are vertices and edges?",
+      "answer": "A vertex represents a node in a graph. An edge represents a connection between vertices."
+    },
+    {
+      "number": 82,
+      "module": 5,
+      "question": "What is a directed graph?",
+      "answer": "A directed graph is a graph whose edges have a specified direction."
+    },
+    {
+      "number": 83,
+      "module": 5,
+      "question": "What is an undirected graph?",
+      "answer": "An undirected graph is a graph whose edges have no direction."
+    },
+    {
+      "number": 84,
+      "module": 5,
+      "question": "What is a weighted graph?",
+      "answer": "A weighted graph is a graph in which edges have associated values such as cost, distance or time."
+    },
+    {
+      "number": 85,
+      "module": 5,
+      "question": "What is the degree of a vertex?",
+      "answer": "In an undirected graph, the degree of a vertex is the number of edges incident on it."
+    },
+    {
+      "number": 86,
+      "module": 5,
+      "question": "What is a path in a graph?",
+      "answer": "A path is a sequence of vertices in which consecutive vertices are connected by edges."
+    },
+    {
+      "number": 87,
+      "module": 5,
+      "question": "What is hashing?",
+      "answer": "Hashing is a technique for mapping keys to positions in a table using a hash function."
+    },
+    {
+      "number": 88,
+      "module": 5,
+      "question": "What is a hash function?",
+      "answer": "A hash function converts a key into an index in a hash table. For example, h(key) = key % 10."
+    },
+    {
+      "number": 89,
+      "module": 5,
+      "question": "What is a hash table?",
+      "answer": "A hash table is a data structure that stores items using key-to-index mapping."
+    },
+    {
+      "number": 90,
+      "module": 5,
+      "question": "What is a collision in hashing?",
+      "answer": "A collision occurs when two different keys map to the same hash-table index."
+    },
+    {
+      "number": 91,
+      "module": 5,
+      "question": "What is static hashing?",
+      "answer": "Static hashing uses a hash table with a fixed number of address locations or buckets."
+    },
+    {
+      "number": 92,
+      "module": 5,
+      "question": "What is dynamic hashing?",
+      "answer": "Dynamic hashing allows the hash structure or number of buckets to expand or change as data grows."
+    },
+    {
+      "number": 93,
+      "module": 5,
+      "question": "What is a priority queue?",
+      "answer": "A priority queue is a data structure in which elements are removed according to priority rather than only insertion order."
+    },
+    {
+      "number": 94,
+      "module": 5,
+      "question": "What is a single-ended priority queue?",
+      "answer": "It supports access to or removal of an element at one priority extreme, such as the minimum or maximum."
+    },
+    {
+      "number": 95,
+      "module": 5,
+      "question": "What is a double-ended priority queue?",
+      "answer": "It supports access to and removal of both the minimum-priority and maximum-priority elements."
+    },
+    {
+      "number": 96,
+      "module": 5,
+      "question": "What is a leftist tree?",
+      "answer": "A leftist tree is a heap-ordered binary tree that also maintains the leftist property."
+    },
+    {
+      "number": 97,
+      "module": 5,
+      "question": "What is the leftist property?",
+      "answer": "At every node, the null path length of the left child is greater than or equal to that of the right child."
+    },
+    {
+      "number": 98,
+      "module": 5,
+      "question": "What is null path length?",
+      "answer": "It is a measure of the shortest path from a node to a missing child or null link; the exact base convention can vary by textbook. 99.What is the purpose of a leftist tree? Answer: A leftist tree supports efficient priority-queue operations, especially merging two heaps."
+    }
+  ]
+}

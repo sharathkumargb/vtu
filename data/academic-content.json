@@ -1,0 +1,213 @@
+{
+  "verifiedScope": "Uploaded 2025 third-semester syllabus only",
+  "courses": [
+    {
+      "code": "1BMATCS301",
+      "name": "Probability, Distributions and Statistics",
+      "scheme": "2025",
+      "semester": 3,
+      "modules": [
+        {
+          "number": 1,
+          "title": ": Modular Arithmetic",
+          "sourceText": "Module-1: Modular Arithmetic\n            Introduction of modular arithmetic and its applications in Computer Science and Engineering. Introduction\n            to Congruences, Linear Congruences, The Remainder theorem, Solving Polynomials, Linear Diophantine\n            Equation, System of Linear Congruences, Euler’s Theorem, Wilson Theorem and Fermat’s little theorem.\n            Applications of Congruences-RSA algorithm.\n\n           [Textbook-3: Chapters 4, 5, 6, 7 and 9]\n                                                                                                     Number of Hours: 8"
+        },
+        {
+          "number": 2,
+          "title": ": Statistics",
+          "sourceText": "Module-2: Statistics\n           Principles of least squares, Curve fitting by the method of least squares in the form: 𝑦 = 𝑎 + 𝑏𝑥 ,\n            𝑦 = 𝑎 + 𝑏𝑥 + 𝑐𝑥 2 , and 𝑦 = 𝑎𝑥 𝑏 . Correlation, Coefficient of correlation, Lines of regression, Angle between\n           regression lines, rank correlation.\n\n           [Textbook-1: Chapters 11 and 12, Textbook-2: Chapters 13 and 14]\n                                                                                                     Number of Hours: 8"
+        },
+        {
+          "number": 3,
+          "title": ": Probability Distributions",
+          "sourceText": "Module-3: Probability Distributions\n           Review of basic probability theory. Random variables (discrete and continuous), probability mass and\n           density functions. Mathematical expectation: mean and variance. Binomial, Poisson and normal distributions-\n           problems (derivations for mean and standard deviation for Binomial and Poisson distributions only).\n\n           [Textbook-1: Chapter -3, 4, 5, 6, Textbook-2: Chapters 6 and 7]\n                                                                                                     Number of Hours: 9"
+        },
+        {
+          "number": 4,
+          "title": ": Joint probability distribution",
+          "sourceText": "Module-4: Joint probability distribution\n           Joint Probability distribution for two discrete random variables, expectation, covariance and correlation.\n           Markov Chain: Introduction to Stochastic Process, Probability Vectors, Stochastic matrices, Regular stochastic\n           matrices, Markov chains, Higher transition probabilities, Stationary distribution of Regular Markov chains.\n\n\n\n\n17082026                                                                                                                  1\n\f                                                                                                                              2\n\n           [Textbook-1: Chapter -3, 4, 5, 6, Textbook-4: Chapter-8]                                    Number of\n           Hours: 8"
+        },
+        {
+          "number": 5,
+          "title": ": Statistical Inference",
+          "sourceText": "Module-5: Statistical Inference\n            Sampling distribution, standard error. Levels of significance. Testing of hypothesis. Test of significances.\n            Confidence limits, simple sampling of attributes. Sampling variables, central limit theorem and confidences\n            limit for unknown mean.\n            Test of significance for large samples (mean, proportion). Comparison of large samples (mean, proportion).\n            Test of Significance for means of two small samples, students-‘t’ distribution, and Chi-square distribution as\n            a test of goodness of fit.\n           [Textbook-1: Chapter 8 and 10, Textbook-2: Chapters-8, 9, 10 and 12]\n                                                                                                          Number of Hours: 9"
+        }
+      ],
+      "practical": ""
+    },
+    {
+      "code": "1BCS302",
+      "name": "Object Oriented Programming with Java",
+      "scheme": "2025",
+      "semester": 3,
+      "modules": [
+        {
+          "number": 1,
+          "title": "An Overview of Java: Object-Oriented Programming (Two Paradigms, Abstraction, The Three OOP",
+          "sourceText": "Module-1\n           An Overview of Java: Object-Oriented Programming (Two Paradigms, Abstraction, The Three OOP\n           Principles), Using Blocks of Code, Lexical Issues (Whitespace, Identifiers, Literals, Comments, Separators,\n           The Java Keywords).\n\n           Data Types, Variables, and Arrays: The Primitive Types (Integers, Floating-Point Types, Characters,\n           Booleans), Variables, Type Conversion and Casting, Automatic Type Promotion in Expressions, Arrays.\n\n           Operators: Arithmetic Operators, Relational Operators, Boolean Logical Operators, The Assignment\n           Operator, The ? Operator, Operator Precedence, Using Parentheses.\n\n           Control Statements: Java’s Selection Statements (if, The Traditional switch), Iteration Statements (while,\n           do-while, for, The For-Each Version of the for Loop, Local Variable Type Inference in a for Loop,Nested\n           Loops), Jump Statements (Using break, Using continue, return).\n\n           Textbook: Chapters 2, 3, 4, 5                                                       Number of Hours: 9"
+        },
+        {
+          "number": 2,
+          "title": "Introducing Classes: Class Fundamentals, Declaring Objects, Assigning Object Reference Variables,",
+          "sourceText": "Module-2\n           Introducing Classes: Class Fundamentals, Declaring Objects, Assigning Object Reference Variables,\n           Introducing Methods, Constructors, the 'this' Keyword, and Garbage Collection.\n\n           Methods and Classes: Overloading Methods, Using Objects as Parameters, Argument Passing, Returning\n           Objects, Recursion, Introducing Access Control, Understanding static, Introducing final, Introducing Nested\n           and Inner Classes.\n\n           Textbook: Chapters 6, 7                                                              Number of Hours: 8"
+        },
+        {
+          "number": 3,
+          "title": "Inheritance: Inheritance Basics, Using super, Creating a Multilevel Hierarchy, When Constructors Are",
+          "sourceText": "Module-3\n           Inheritance: Inheritance Basics, Using super, Creating a Multilevel Hierarchy, When Constructors Are\n           Executed, Method Overriding, Dynamic Method Dispatch, Using Abstract Classes, Using `final` with\n           Inheritance, Local Variable Type Inference and Inheritance, The Object Class.\n\n           Packages: Packages, Packages and Member Access, Importing Packages.\n\n\n\n\n17082026                                                                                                                 1\n\f                                                                                   IPCC (4 Credits) template30.03.2026    2\n\n           Interfaces: Interfaces, Default Interface Methods, Use static Methods in an Interface, Private Interface\n           Methods.\n\n           Textbook: Chapters 8, 9                                                                 Number of Hours: 9"
+        },
+        {
+          "number": 4,
+          "title": "Exceptions: Exception-Handling Fundamentals, Exception Types, Uncaught Exceptions, Using try and catch,",
+          "sourceText": "Module-4\n           Exceptions: Exception-Handling Fundamentals, Exception Types, Uncaught Exceptions, Using try and catch,\n           Multiple catch Clauses, Nested try Statements, throw, throws, finally, Java’s Built-in Exceptions, Creating Your\n           Own Exception Subclasses, Chained Exceptions.\n\n           Multithreaded Programming: The Java Thread Model, The Main Thread, Creating a Thread, Creating\n           Multiple Threads, Using isAlive() and join(), Thread Priorities,Obtaining a Thread’s State.\n\n           Textbook: Chapters 10, 11                                                               Number of Hours: 8"
+        },
+        {
+          "number": 5,
+          "title": "Enumerations, Type Wrappers and Autoboxing: Enumerations (Enumeration Fundamentals, The values()",
+          "sourceText": "Module-5\n           Enumerations, Type Wrappers and Autoboxing: Enumerations (Enumeration Fundamentals, The values()\n           and valueOf() Methods), Type Wrappers (Character, Boolean, The Numeric Type Wrappers), Autoboxing\n           (Autoboxing and Methods, Autoboxing/Unboxing Occurs in Expressions, Autoboxing/Unboxing Boolean and\n           Character Values).\n\n           Generics: A Simple Generics Example, A Generic Class with Two Type Parameters, The General Form of a\n           Generic Class.\n\n           Textbook: Chapters 12, 14                                                               Number of Hours: 8"
+        }
+      ],
+      "practical": "PRACTICAL COMPONENT OF IPCC\n               1.   Develop a Java program to add TWO matrices of suitable order N.\n               2.   Develop a stack class to hold a maximum of 10 integers with suitable methods. Develop a Java main\n                    method to illustrate Stack operations.\n               3.   Create a Java class called Student with the USN,Name,Branch,Phone details as variables within it.\n                    Write a Java program to create N Student objects and print the USN, Name, Branch, and Phone of these\n                    objects with suitable headings.\n               4.   Develop a Java program to create a class named Shape. Create three sub classes, namely: circle,\n                    triangle and square. Each class has two member functions named draw and erase. Demonstrate the\n                    concepts of polymorphism by developing appropriate methods, defining member data, and\n                    implementing the main program.\n               5.   Develop a Java program to create an interface Resizable with methods resizeWidth(int width) and\n                    resizeHeight(int height) that allow an object to be resized. Create a class Rectangle that implements\n                    the Resizable interface and implements the resize methods.\n               6.   Develop a Java program to create a package named mypack and import & implement it in a suitable\n                    class.\n               7.   Develop a Java program to raise a custom exception (user-defined exception) for DivisionByZero\n                    using try, catch, throw and finally.\n               8.   Develop a program to create a class MyThread with           a class constructor, call the base class\n                    constructor, using super and start the thread. The run method of the class starts after this. It can be\n                    observed that both main thread and created child thread are executed concurrently.\n\n\n\n\n17082026                                                                                                                      2\n\f                                                                                  IPCC (4 Credits) template30.03.2026   3\n\n               9.   Develop a Java program using an enumeration called Department containing CSE, ISE, ECE, and\n                    MECH. Accept a department name as input and display the selected department using valueOf().\n               10. Develop a Java program to read the marks of three subjects as strings, convert them into wrapper\n                    objects, calculate the total and average using autoboxing/unboxing and display the result.\n               11. Micro Project: A team of two to three students shall develop a project and submit a brief report for\n                    a specific task assigned by the course instructor based on the concepts covered in the syllabus.\n           Note: Each experiment (1 to 10) will be evaluated for 30 marks (total 300), and the micro-project for 120\n           marks. Total marks (420) shall be scaled down to 15. Make use of the most recent version of the IDE tool for\n           program development.\n           "
+    },
+    {
+      "code": "1BCS303",
+      "name": "Digital Design and Computer Organization",
+      "scheme": "2025",
+      "semester": 3,
+      "modules": [
+        {
+          "number": 1,
+          "title": "Boolean Algebra and Logic Gates: Basic Theorems And Properties of Boolean Algebra, Boolean Functions, Digital",
+          "sourceText": "Module-1\n           Boolean Algebra and Logic Gates: Basic Theorems And Properties of Boolean Algebra, Boolean Functions, Digital\n           Logic Gates, Integrated Circuits.\n\n           Gate-Level Minimization: Introduction, The Map Method, Four-Variable K-Map, Product of sums simplification,\n           Don’t-Care Conditions, NAND and NOR Implementation.\n\n           Textbook-1: Chapter- 2 (2.4, 2.5, 2.8,2.9), Chapter-3 (3.1, 3.2,3.3,3.4, 3.5, 3.6)              Number of Hours: 12"
+        },
+        {
+          "number": 2,
+          "title": "Combinational Logic: Introduction, Combinational Circuits, Analysis of Combinational Circuits, Design",
+          "sourceText": "Module-2\n           Combinational Logic: Introduction, Combinational Circuits, Analysis of Combinational Circuits, Design\n           Procedure, Binary Adder – Subtractor, Decoders, Encoders, Multiplexers.\n\n           Synchronous Sequential Logic: Introduction, Sequential Circuits, Storage Elements: Latches, Flip-Flops.\n\n           Textbook-1: Chapter- 4 (4.1, 4.2, 4.3, 4.4, 4.5, 4.9, 4.10, 4.11), Chapter-5 (5.1, 5.2, 5.3, 5.4)\n                                                                                                        Number of Hours: 12"
+        },
+        {
+          "number": 3,
+          "title": "Basic Structure of Computers: Functional Units, Basic Operational Concepts, Bus structure, Performance –",
+          "sourceText": "Module-3\n           Basic Structure of Computers: Functional Units, Basic Operational Concepts, Bus structure, Performance –\n           Processor Clock, Basic Performance Equation, Clock Rate, Instruction Set: CISC an RISC, Performance\n           Measurement.\n\n           Machine Instructions and Programs: Memory Location and Addresses, Memory Operations, Instruction and\n           Instruction sequencing, Addressing Modes.\n\n           Textbook-2: Chapter -1 (1.2, 1.3, 1.4, 1.6), Chapter -2 (2.2, 2.3, 2.4, 2.5)                   Number of Hours: 10"
+        },
+        {
+          "number": 4,
+          "title": "Input/Output Organization: Accessing I/O Devices, Interrupts – Interrupt Hardware, Enabling and Disabling",
+          "sourceText": "Module-4\n           Input/Output Organization: Accessing I/O Devices, Interrupts – Interrupt Hardware, Enabling and Disabling\n           Interrupts, Handling Multiple Devices, Direct Memory Access, Buses.\n\n           The Memory System: Some Basic Concepts, Semiconductor RAM Memories, Read Only Memory, Speed, size\n           and Cost of memory systems. Cache Memories – Mapping Functions.\n\n\n\n\n17082026                                                                                                                           1\n\f                                                                                   VTU/PCC-PEC-OEC (3 Credits) template 20 06 20262\n\n\n           Textbook-2: Chapter – 4 (4.1, 4.2.1, 4.2.2, 4.2.3, 4.4, 4.5), Chapter-5 (5.1, 5.2, 5.3, 5.4, 5.5.1)\n                                                                                                      Number of Hours: 12"
+        },
+        {
+          "number": 5,
+          "title": "Basic Processing Unit: Some Fundamental Concepts, Execution of a Complete Instruction, Multiple Bus",
+          "sourceText": "Module-5\n           Basic Processing Unit: Some Fundamental Concepts, Execution of a Complete Instruction, Multiple Bus\n           Organization. Hardwired Control.\n\n           Pipelining: Basic concepts, Role of Cache memory, Pipeline Performance.\n           Textbook-2: Chapter -7 (7.1, 7.2, 7.3,7.4), Chapter – 8 (8.1)                                 Number of Hours: 10"
+        }
+      ],
+      "practical": ""
+    },
+    {
+      "code": "1BCS304",
+      "name": "Operating Systems",
+      "scheme": "2025",
+      "semester": 3,
+      "modules": [
+        {
+          "number": 1,
+          "title": "Introduction to operating systems, System structures: What operating systems do; Computer System",
+          "sourceText": "Module-1\n            Introduction to operating systems, System structures: What operating systems do; Computer System\n            organization; Computer System architecture; Operating System structure; Operating System operations;\n            Process management; Memory management; Storage management.\n\n           Operating System Services: User - Operating System interface; System calls; Types of system calls;\n           System programs; Operating system design and implementation; Operating System structure;\n\n           Textbook 1: Chapter – 1 (1.1-1.8), 2 (2.2-2.7)                                         Number of Hours: 09"
+        },
+        {
+          "number": 2,
+          "title": "Process Management: Process concept; Process scheduling; Operations on processes; Inter-process",
+          "sourceText": "Module-2\n           Process Management: Process concept; Process scheduling; Operations on processes; Inter-process\n           communication\n           communication.\n\n           Multi-threaded Programming: Overview; Multithreading models; Thread Libraries; Threading issues.\n           Process Scheduling: Basic concepts; Scheduling Criteria; Scheduling Algorithms; Thread scheduling;\n           Multiple-processor scheduling.\n\n           Textbook 1: Chapter – 3 (3.1-3.4), 4 (4.1,4.3,4.4,4.6), 5 (5.1 -5.5)                    Number of Hours: 08"
+        },
+        {
+          "number": 3,
+          "title": "Process Synchronization: Background, The critical section problem; Peterson’s solution;",
+          "sourceText": "Module-3\n           Process Synchronization: Background, The critical section problem; Peterson’s solution;\n           Synchronization hardware; Semaphores; Classical problems of synchronization.\n\n           Deadlocks: System model; Deadlock characterization; Methods for handling deadlocks; Deadlock\n           prevention; Deadlock avoidance; Deadlock detection and recovery from deadlock.\n\n           Textbook 1: Chapter – 6 (6.1-6.4, 6.6, 6.7), 7 (7.1 -7.7)                              Number of Hours: 09"
+        },
+        {
+          "number": 4,
+          "title": "Memory Management: Memory management strategies: Background; Swapping; Contiguous memory",
+          "sourceText": "Module-4\n           Memory Management: Memory management strategies: Background; Swapping; Contiguous memory\n           allocation; Paging; Structure of page table; Segmentation.\n\n\n\n\n17082026                                                                                                                         1\n\f                                                                                 VTU/PCC-PEC-OEC (3 Credits) template30032026   2\n\n           Virtual Memory Management: Background; Demand paging; Copy-on-write; Page replacement;\n           Allocation of frames; Thrashing.\n\n           Textbook 1: Chapter -8 (8.1-8.6), 9 (9.1-9.6)                                         Number of Hours: 08"
+        },
+        {
+          "number": 5,
+          "title": "File System: File system: File concept; Access methods; Directory and Disk structure; File system mounting;",
+          "sourceText": "Module-5\n           File System: File system: File concept; Access methods; Directory and Disk structure; File system mounting;\n           File sharing.\n\n           Implementing File system: File system structure; File system implementation; Directory implementation;\n           Allocation methods; Free space management.\n\n           Mass Storage Structure: Mass storage structures; Disk structure; Disk attachment; Disk scheduling; Disk\n           management.\n\n           Textbook 1: Chapter – 10 (10.1-10.5) , 11 (11.1-11.5), 12 (12.1-12.5)                   Number of Hours: 08"
+        }
+      ],
+      "practical": ""
+    },
+    {
+      "code": "1BCS305",
+      "name": "Data Structures and Applications",
+      "scheme": "2025",
+      "semester": 3,
+      "modules": [
+        {
+          "number": 1,
+          "title": "Introduction: Data Structures, Classifications (Primitive & Non-Primitive).",
+          "sourceText": "Module-1\n           Introduction: Data Structures, Classifications (Primitive & Non-Primitive).\n\n           Pointers and Dynamic Memory Allocation, Arrays, Dynamically Allocated Arrays, Structures and Unions, Polynomials.\n\n           Sparse Matrices: Sparse Matrix Representation and Transposing a Matrix.\n\n           Textbook: Chapter-1 (1.2), Chapter-2 (2.1-2.4, 2.5.2, 2.5.3), Reference Book-1 (1.3)               Number of Hours:\n           08"
+        },
+        {
+          "number": 2,
+          "title": "Stacks: Definition, Stack Operations, Array Representation of Stacks, Stacks using Dynamic Arrays, Stack Applications:",
+          "sourceText": "Module-2\n           Stacks: Definition, Stack Operations, Array Representation of Stacks, Stacks using Dynamic Arrays, Stack Applications:\n           Polish notation, Infix to Postfix Conversion, Evaluation of Postfix Expression.\n\n           Queues: Definition, Array Representation, Queue Operations.\n\n           Textbook: Chapter-3 (3.1-3.3, 3.6)                                                               Number of Hours: 08"
+        },
+        {
+          "number": 3,
+          "title": "Circular Queues, Circular queues using Dynamic arrays, Multiple Stacks and Queues.",
+          "sourceText": "Module-3\n           Circular Queues, Circular queues using Dynamic arrays, Multiple Stacks and Queues.\n\n           LINKED LISTS: Singly Linked Lists and Chains, Representing Chains in C, Linked Stacks and Queues, Additional List\n           Operations, Sparse Matrices: Sparse Matrix Representation, Doubly Linked List.\n\n           Textbook: Chapter-3 (3.4, 3.7), Chapter-4 (4.1 to 4.3, 4.5, 4.7.1, 4.8)                        Number of Hours: 09"
+        },
+        {
+          "number": 4,
+          "title": "Trees: Introduction-Terminology, Binary Trees, Properties of Binary trees, Array and linked Representation of Binary",
+          "sourceText": "Module-4\n           Trees: Introduction-Terminology, Binary Trees, Properties of Binary trees, Array and linked Representation of Binary\n           Trees, Binary Tree Traversals – preorder, Inorder, postorder, Threaded Binary Trees.\n\n           Binary Search Trees – Definition, Searching, Insertion, Deletion, Counting Binary Trees.\n\n           Textbook: Chapter-5 (5.1.1, 5.2, 5.3.1-5.3.3, 5.5, 5.7.1- 5.7.4, 5.11.1)                          Number of Hours: 09"
+        },
+        {
+          "number": 5,
+          "title": "GRAPHS: The Graph Abstract Data Types, Elementary Graph Operations.",
+          "sourceText": "Module-5\n           GRAPHS: The Graph Abstract Data Types, Elementary Graph Operations.\n\n           HASHING: Introduction, Static Hashing, Dynamic Hashing.\n\n           PRIORITY QUEUES: Single and double ended Priority Queues, Leftist Trees.\n\n           Textbook: Chapter 6 (6.1, 6.2), Chapter 8 (8.1 to 8.3), Chapter 9 (9.1, 9.2)                       Number of Hours:\n           08\n\n\n\n17082026                                                                                                                 1\n\f                                                                                                                         2"
+        }
+      ],
+      "practical": ""
+    },
+    {
+      "code": "1BCSL306",
+      "name": "Data Structures and Applications Laboratory",
+      "scheme": "2025",
+      "semester": 3,
+      "modules": [],
+      "practical": ""
+    },
+    {
+      "code": "1BCSL307A",
+      "name": "Project Management with Git",
+      "scheme": "2025",
+      "semester": 3,
+      "modules": [],
+      "practical": ""
+    },
+    {
+      "code": "1BAIL307A",
+      "name": "Exploratory Data Analysis",
+      "scheme": "2025",
+      "semester": 3,
+      "modules": [],
+      "practical": ""
+    },
+    {
+      "code": "1BCP308",
+      "name": "Community Project / Societal Project",
+      "scheme": "2025",
+      "semester": 3,
+      "modules": [],
+      "practical": ""
+    }
+  ],
+  "pending": {
+    "2022 CSE": "Upload official syllabus",
+    "2022 AI&ML": "Upload official syllabus",
+    "2025 AI&ML": "Upload official syllabus",
+    "other semesters": "Upload official syllabus"
+  }
+}
